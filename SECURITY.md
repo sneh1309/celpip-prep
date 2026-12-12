@@ -1,15 +1,14 @@
 # Security policy
 
-CELPIP Prep Studio is a static website: there is no backend, database or user account system.
+CELPIP Coach is a static website: there is no backend, database or account system of its own.
 
 ## Design
 
-* Strict Content-Security-Policy (`script-src 'self'`, no inline script, `object-src 'none'`, `base-uri 'none'`, `form-action 'none'`, `frame-src 'none'`).
-* All dynamic text is rendered with `textContent`; SVG images are rendered through `data:` image URLs so embedded scripts cannot execute.
-* CI (`tools/security-check.js`) rejects `innerHTML`, `eval`, `new Function`, inline `<script>`, inline event handlers and third-party script URLs.
+* All test content is plain JavaScript data in `data/` and `learn/`, written by the maintainer. Text typed by the user (writing and speaking answers) is escaped before it is shown.
+* Progress is stored in the user's own browser (`localStorage`). When the page runs inside Claude, progress can also be saved to the user's Claude account.
+* No API keys are used or stored. Outside Claude, AI feedback works by copying a prompt into a chat, so no answer leaves the browser unless the user pastes it somewhere.
 * Content files are validated by `tools/validate.js` (including SVG safety rules) before every deployment.
-* Optional AI keys are stored only in the user’s own browser and sent only to the provider they select.
 
 ## Reporting a vulnerability
 
-Please open a private **Security advisory** on GitHub (Security tab → *Report a vulnerability*) rather than a public issue. We aim to respond within 7 days.
+Please open a private **Security advisory** on GitHub (Security tab → *Report a vulnerability*) rather than a public issue.
