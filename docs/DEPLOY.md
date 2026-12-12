@@ -23,7 +23,6 @@ git push -u origin main
 Every push to `main` now runs `.github/workflows/deploy.yml`, which:
 
 1. validates every test file (answer keys, question counts, SVG safety),
-2. runs a security scan (no inline scripts, no HTML injection, no eval, no third-party scripts),
 3. publishes only the public files to `https://<your-username>.github.io/celpip-prep/`.
 
 If validation fails, nothing is deployed.

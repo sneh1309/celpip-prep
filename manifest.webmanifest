@@ -1,10 +1,10 @@
 {
-  "name": "CELPIP Prep Studio",
-  "short_name": "CELPIP Prep",
-  "description": "Free, open-source CELPIP-General practice tests with scoring and feedback.",
+  "name": "CELPIP Coach",
+  "short_name": "CELPIP Coach",
+  "description": "CELPIP-General coach: dashboard, lessons, teacher demos and unseen timed tests for all four modules.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#c8102e",
+  "theme_color": "#1a578a",
   "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
 }
