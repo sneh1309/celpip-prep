@@ -1,3 +1,2 @@
-# Replace with your GitHub username. Every change needs your approval when
-# "Require review from Code Owners" is enabled in the branch ruleset.
-* @YOUR-GITHUB-USERNAME
+# Every change needs the owner's approval when "Require review from Code Owners" is on in the branch ruleset.
+* @sneh1309
